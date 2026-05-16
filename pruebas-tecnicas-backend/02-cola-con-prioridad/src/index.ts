@@ -1,0 +1,1 @@
+export { CustomerQueue } from './CustomerQueue';
